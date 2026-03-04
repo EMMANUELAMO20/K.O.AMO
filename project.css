@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7fa;
+    color: #333;
+}
+
+/* NAVBAR */
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+header.scrolled {
+    background: #fff;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: cyan;
+}
+
+.logo span {
+    color: pink;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+}
+
+.donate-btn {
+    background: #f4b400;
+    padding: 8px 18px;
+    border-radius: 20px;
+    color: #fff !important;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 24px;
+}
+
+/* HERO */
+.projects-hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("https://images.pexels.com/photos/9090746/pexels-photo-9090746.jpeg" )center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    margin-top: 80px;
+}
+
+/* FILTER */
+.project-filter {
+    text-align: center;
+    padding: 40px 10%;
+}
+
+.filter-btn {
+    padding: 8px 18px;
+    margin: 5px;
+    border: none;
+    background: #eee;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: #f4b400;
+    color: #fff;
+}
+
+/* GRID */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 60px 10%;
+}
+
+.project-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-img {
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+}
+
+.img1 {
+    background-image: url("https://images.pexels.com/photos/9090747/pexels-photo-9090747.jpeg");
+}
+
+.img2 {
+    background-image: url("https://images.pexels.com/photos/4483669/pexels-photo-4483669.jpeg");
+}
+
+.img3 {
+    background-image: url("https://images.pexels.com/photos/28101461/pexels-photo-28101461.jpeg");
+}
+
+.project-content {
+    padding: 20px;
+}
+
+/* PROGRESS */
+.progress-bar {
+    background: #eee;
+    height: 8px;
+    border-radius: 5px;
+    margin: 10px 0;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    width: 0;
+    background: #f4b400;
+    transition: 2s ease;
+}
+
+.details-btn {
+    padding: 8px 15px;
+    background: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    max-width: 500px;
+    text-align: center;
+}
+
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.modal-donate {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #f4b400;
+    color: #fff;
+    text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: #ccc;
+    padding: 50px 10%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* REVEAL */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 1s;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* MOBILE */
+@media(max-width:768px) {
+    .nav-links {
+        position: fixed;
+        right: -100%;
+        top: 0;
+        height: 100vh;
+        width: 70%;
+        background: #fff;
+        flex-direction: column;
+        padding: 100px 30px;
+        transition: 0.4s;
+    }
+
+    .nav-links.active {
+        right: 0;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}

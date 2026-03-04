@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Donate | E.Y Foundation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="donate.css">
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="navbar">
+            <div class="logo">E.Y<span>Foundation</span></div>
+            <nav class="nav-links" id="navLinks">
+                <a href="ey.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="project.html">Projects</a>
+                <a href="blog.html">Blog</a>
+                <a href="volunteer.html">Volunteer</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="menu-toggle" id="menuToggle">&#9776;</div>
+        </div>
+    </header>
+
+    <section class="donate-hero">
+        <div class="hero-content">
+            <h1>Support Our Mission</h1>
+            <p>Your donation helps transform lives and build stronger communities.</p>
+        </div>
+    </section>
+
+    <section class="donation-progress reveal">
+        <h2>Campaign Progress</h2>
+        <div class="progress-bar">
+            <div class="progress" id="progressBar"></div>
+        </div>
+        <p><strong>$0</strong> raised of $10,000 goal</p>
+    </section>
+
+    <section class="donate-section reveal">
+
+        <div class="donate-container">
+
+            <div class="donation-options">
+                <h3>Select Amount</h3>
+                <div class="amount-buttons">
+                    <button type="button" class="amount-btn">$25</button>
+                    <button type="button" class="amount-btn">$50</button>
+                    <button type="button" class="amount-btn">$100</button>
+                    <button type="button" class="amount-btn">$250</button>
+                </div>
+
+                <input type="number" id="customAmount" placeholder="Custom Amount">
+
+                <div class="impact-box">
+                    <h4>Your Impact</h4>
+                    <p id="impactText">Your support can provide meals and essential supplies.</p>
+                </div>
+            </div>
+
+            <div class="payment-form">
+                <h3>Secure Payment</h3>
+                <form id="donateForm">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <input type="text" placeholder="Card Number" required>
+                    <div class="card-row">
+                        <input type="text" placeholder="MM/YY" required>
+                        <input type="text" placeholder="CVC" required>
+                    </div>
+                    <button type="submit" class="donate-btn">Donate Now</button>
+                </form>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="impact-stats reveal">
+        <div class="stat-box">
+            <h2 class="counter" data-target="0">0</h2>
+            <p>Meals Provided</p>
+        </div>
+        <div class="stat-box">
+            <h2 class="counter" data-target="0">0</h2>
+            <p>Children Supported</p>
+        </div>
+        <div class="stat-box">
+            <h2 class="counter" data-target="0">0</h2>
+            <p>Communities Reached</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div>
+                <h3>E.Y Foundation</h3>
+                <p>Empowering lives through compassion and action.</p>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>Email: info@Brightfuturecampaign.org</p>
+                <p>Phone: +233 000 000 000</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 EMMANUEL YECHEZKEL FOUNDATION (E.Y foundation). All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="donate.js"></script>
+</body>
+
+</html>

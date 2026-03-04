@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Blog | E.Y Foundation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="blog.css">
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="navbar">
+            <div class="logo">E.Y<span>Foundation</span></div>
+            <nav class="nav-links" id="navLinks">
+                <a href="ey.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="project.html">Projects</a>
+                <a href="volunteer.html">Volunteer</a>
+                <a href="contact.html">Contact</a>
+                <a href="donate.html" class="donate-btn">Donate</a>
+            </nav>
+            <div class="menu-toggle" id="menuToggle">&#9776;</div>
+        </div>
+    </header>
+
+    <section class="blog-hero">
+        <div class="hero-content">
+            <h1>Our Blog &AMP; Stories</h1>
+            <p>Updates, Impact Stories &AMP; Community News</p>
+        </div>
+    </section>
+
+    <section class="blog-controls reveal">
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search articles...">
+        </div>
+        <div class="category-filter">
+            <button type="button" class="filter-btn active" data-category="all">All</button>
+            <button type="button" class="filter-btn" data-category="health">Health</button>
+            <button type="button" class="filter-btn" data-category="education">Education</button>
+            <button type="button" class="filter-btn" data-category="community">Community</button>
+        </div>
+    </section>
+
+    <section class="featured-post reveal">
+        <div class="featured-image"></div>
+        <div class="featured-content">
+            <span class="badge">Featured</span>
+            <h2>Transforming Rural Education in Ghana</h2>
+            <p>Discover how our recent outreach program impacted over 500 students in underserved communities.</p>
+            <a href="#" class="read-more">Read More →</a>
+        </div>
+    </section>
+
+    <section class="blog-grid reveal" id="blogGrid">
+
+        <div class="blog-card" data-category="health">
+            <div class="blog-img img1"></div>
+            <div class="blog-content">
+                <span class="category">Health</span>
+                <h3>Medical Outreach Success</h3>
+                <p>Providing free medical screening and support to rural families.</p>
+                <a href="#">Read More</a>
+            </div>
+        </div>
+
+        <div class="blog-card" data-category="education">
+            <div class="blog-img img2"></div>
+            <div class="blog-content">
+                <span class="category">Education</span>
+                <h3>Back to School Initiative</h3>
+                <p>Supplying books and learning materials to students in need.</p>
+                <a href="#">Read More</a>
+            </div>
+        </div>
+
+        <div class="blog-card" data-category="community">
+            <div class="blog-img img3"></div>
+            <div class="blog-content">
+                <span class="category">Community</span>
+                <h3>Clean Water Project</h3>
+                <p>Bringing safe and sustainable water solutions.</p>
+                <a href="#">Read More</a>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="pagination">
+        <button type="button" class="page-btn">1</button>
+        <button type="button" class="page-btn">2</button>
+        <button type="button" class="page-btn">Next →</button>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div>
+                <h3>E.Y Foundation</h3>
+                <p>Empowering lives through compassion and action.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="donate.html">Donate</a>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>Email: info@Brightfuturecampaign.org</p>
+                <p>Phone: +233 000 000 000</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 E.Y Foundation. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="blog.js"></script>
+</body>
+
+</html>

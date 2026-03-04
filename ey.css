@@ -1,0 +1,265 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7fa;
+    color: #333;
+}
+
+/* NAVBAR */
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    transition: 0.4s ease;
+}
+
+header.scrolled {
+    background: black;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    color: #fff;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: cyan;
+}
+
+.logo span {
+    color: pink;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f4b;
+}
+
+.donate-btn {
+    background:blue;
+    padding: 8px 18px;
+    border: none;
+    color: black;
+    cursor: pointer;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url("https://images.unsplash.com/photo-1509099836639-18ba1795216d") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    position: relative;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+    position: relative;
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 6vw, 60px);
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: clamp(14px, 2.5vw, 18px);
+    margin-bottom: 30px;
+}
+
+.btn {
+    padding: 12px 25px;
+    margin: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-yellow {
+    background: #f4b400;
+    color: #fff;
+}
+
+.btn-dark {
+    background: #222;
+    color: #fff;
+}
+
+/* COUNTERS */
+.counters {
+    display: flex;
+    justify-content: space-around;
+    padding: 80px 8%;
+ background: white;
+    text-align: center;
+}
+
+.counter-box h2 {
+    font-size: 40px;
+    color: black;
+}
+
+/* DONATION */
+.donation {
+    padding: 80px 8%;
+    background: #f9fafc;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.progress-container {
+    margin-bottom: 30px;
+}
+
+.progress-bar {
+    background: #ddd;
+    height: 10px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    width: 0;
+    background: green;
+    transition: 2s;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: #ccc;
+    padding: 50px 8%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+footer h3,
+footer h4 {
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+footer a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    margin-bottom: 8px;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+    font-size: 14px;
+}
+
+/* REVEAL */
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: 1s;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* MOBILE */
+@media(max-width:768px) {
+
+    .menu-toggle {
+        display: block;
+        color: black;
+    }
+
+    .nav-links {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100vh;
+        background: black;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 35px;
+        transition: 0.5s ease;
+    }
+
+    .nav-links.active {
+        left: 0;
+    }
+
+    .nav-links a {
+        font-size: 20px;
+    }
+
+    .donate-btn {
+        font-size: 18px;
+        padding: 12px 30px;
+    }
+
+    .counters {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}

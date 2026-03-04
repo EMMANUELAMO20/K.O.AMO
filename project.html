@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Projects | E.Y Foundation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="project.css">
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="navbar">
+            <div class="logo">E.Y<span>Foundation</span></div>
+            <nav class="nav-links" id="navLinks">
+                <a href="ey.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="blog.html">Blog</a>
+                <a href="volunteer.html">Volunteer</a>
+                <a href="contact.html">Contact</a>
+                <a href="donate.html" class="donate-btn">Donate</a>
+            </nav>
+            <div class="menu-toggle" id="menuToggle">&#9776;</div>
+        </div>
+    </header>
+
+    <section class="projects-hero">
+        <div class="hero-content">
+            <h1>Our Projects</h1>
+            <p>Creating sustainable impact across communities</p>
+        </div>
+    </section>
+
+    <section class="project-filter reveal">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="education">Education</button>
+        <button type="button" class="filter-btn" data-filter="health">Health</button>
+        <button type="button" class="filter-btn" data-filter="community">Community</button>
+    </section>
+
+    <section class="projects-grid reveal">
+
+        <div class="project-card" data-category="education">
+            <div class="project-img img1"></div>
+            <div class="project-content">
+                <h3>Rural School Support</h3>
+                <p>Supplying learning materials to underserved schools.</p>
+
+                <div class="progress-bar">
+                    <div class="progress" data-progress="2"></div>
+                </div>
+                <span>2% Funded</span>
+
+                <button type="button" class="details-btn">View Details</button>
+            </div>
+        </div>
+
+        <div class="project-card" data-category="health">
+            <div class="project-img img2"></div>
+            <div class="project-content">
+                <h3>Community Medical Outreach</h3>
+                <p>Free health screening &AMP; medicine support.</p>
+
+                <div class="progress-bar">
+                    <div class="progress" data-progress="2"></div>
+                </div>
+                <span>2% Funded</span>
+
+                <button type="button" class="details-btn">View Details</button>
+            </div>
+        </div>
+
+        <div class="project-card" data-category="community">
+            <div class="project-img img3"></div>
+            <div class="project-content">
+                <h3>Clean Water Initiative</h3>
+                <p>Providing sustainable water systems.</p>
+
+                <div class="progress-bar">
+                    <div class="progress" data-progress="2"></div>
+                </div>
+                <span>2% Funded</span>
+
+                <button type="button" class="details-btn">View Details</button>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Project Details</h2>
+            <p>This project is focused on delivering long-term sustainable impact in communities by partnering with
+                local leaders and volunteers.</p>
+            <a href="donate.html" class="modal-donate">Donate to This Project</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div>
+                <h3>EMMANUEL YECHEZKEL Foundation</h3>
+                <p>Empowering lives through compassion and action.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="about.html">About</a>
+                <a href="blog.html">Blog</a>
+                <a href="donate.html">Donate</a>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>Email: info@Brightfuturecampaign.org</p>
+                <p>Phone: +233 000 000 000</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            © 2026 EMMANUEL YECHEZKEL Foundation(E.Y foundation). All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="project.js"></script>
+</body>
+
+</html>
